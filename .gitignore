@@ -1,0 +1,16 @@
+
+# Configuracion privada
+.env
+.env.*
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Dependencias
+/vendor/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
